@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Low-Code Application Platform Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131926" />
+      <stop offset="100%" stop-color="#1a1f36" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#a371f7" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="300" rx="16" fill="url(#glow2)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#30363d" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Background Workflow & Nodes (kept away from center text) -->
+  <g opacity="0.65">
+    <!-- Left-side animated flow -->
+    <path d="M 60 220 C 120 220, 140 80, 210 80" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <circle cx="60" cy="220" r="6" fill="#58a6ff">
+      <animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="210" cy="80" r="6" fill="#a371f7">
+      <animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Right-side animated flow -->
+    <path d="M 990 220 C 1060 220, 1080 80, 1140 80" fill="none" stroke="#3fb950" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <circle cx="990" cy="220" r="6" fill="#a371f7">
+      <animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1140" cy="80" r="6" fill="#3fb950">
+      <animate attributeName="r" values="5;8;5" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Floating Low-Code Pills (Top/Bottom corners) -->
+    <g>
+      <rect x="70" y="36" width="110" height="26" rx="13" fill="#161b22" stroke="#58a6ff" stroke-width="1.2" />
+      <text x="125" y="53" text-anchor="middle" fill="#58a6ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">UI Builder</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <rect x="1010" y="236" width="120" height="26" rx="13" fill="#161b22" stroke="#3fb950" stroke-width="1.2" />
+      <text x="1070" y="253" text-anchor="middle" fill="#3fb950" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">BPMN Flows</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="4.2s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g>
+    <rect x="240" y="72" width="720" height="156" rx="14" fill="#0d1117" fill-opacity="0.72" stroke="#30363d" stroke-width="1" />
+    <text x="600" y="136" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="0.5">
+      Awesome Low-Code Application Platform
+    </text>
+    <rect x="340" y="154" width="520" height="3" rx="1.5" fill="url(#accentGrad)" />
+    <text x="600" y="186" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">
+      Curated SaaS Suites, Visual App Studios &amp; Open-Source LCAP Ecosystem
+    </text>
+  </g>
+</svg>
