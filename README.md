@@ -51,81 +51,81 @@ The global Low-Code Application Platform (LCAP) market is estimated at **$31.6 b
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hosted visual workflow automation, webhook orchestration, and AI agent pipelines connecting 400+ services.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   AGPL-3.0 open-source Airtable alternative transforming MySQL, PostgreSQL, SQL Server, and SQLite databases into smart spreadsheets, forms, Kanban boards, and REST/GraphQL APIs.
 
-- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub_Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Open-source, customizable CRM and low-code data platform with extensible objects, views, and workflow automation.
 
-- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Single-binary Go + SQLite backend with real-time subscriptions, auth, file storage, and an admin UI.
 
-- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   Open-source backend-as-a-service platform providing auth, databases, storage, serverless functions, and real-time APIs for web and mobile apps.
 
-- **[ToolJet (`ToolJet/ToolJet`)](https://github.com/ToolJet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+- **[ToolJet (`ToolJet/ToolJet`)](https://github.com/ToolJet/ToolJet)** [![GitHub_Stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
   AGPL-3.0 open-source low-code framework offering a visual app builder, built-in ToolJet Database, multiplayer editing, workflows, and 60+ enterprise data connectors.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Apache-2.0 open-source low-code platform for building enterprise dashboards, CRUD apps, and AI workflows with drag-and-drop widgets, JavaScript bindings, and 25+ connectors.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source composable data platform wrapping any SQL database with an instant no-code Data Studio, granular RBAC, visual approval flows, and REST/GraphQL APIs.
 
-- **[Refine (`refinedev/refine`)](https://github.com/refinedev/refine)** [![GitHub stars](https://img.shields.io/github/stars/refinedev/refine?style=social&color=white)](https://github.com/refinedev/refine/stargazers)  
+- **[Refine (`refinedev/refine`)](https://github.com/refinedev/refine)** [![GitHub_Stars](https://img.shields.io/github/stars/refinedev/refine?style=social&color=white)](https://github.com/refinedev/refine/stargazers)  
   MIT-licensed React meta-framework rapidly generating enterprise CRUD applications, B2B portals, and dashboards over REST/GraphQL/Supabase.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Apache-2.0 declarative YAML workflow and event-driven orchestration platform with a built-in low-code UI.
 
-- **[Budibase (`budibase/budibase`)](https://github.com/budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
+- **[Budibase (`budibase/budibase`)](https://github.com/budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
   Self-hosted open-source low-code platform for building business apps, forms, approval workflows, and admin panels over PostgreSQL, MySQL, MSSQL, REST, or its built-in DB.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code/low-code workflow automation and AI agent builder with a visual flow canvas and TypeScript piece extensibility.
 
-- **[NocoBase (`nocobase/nocobase`)](https://github.com/nocobase/nocobase)** [![GitHub stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
+- **[NocoBase (`nocobase/nocobase`)](https://github.com/nocobase/nocobase)** [![GitHub_Stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
   Extensibility-first AGPL-3.0 open-source no-code/low-code development platform separating data models from UI with a microkernel plugin architecture and desktop/mobile builders.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   AGPL-3.0 open-source developer platform turning Python, TypeScript, Go, Bash, and SQL scripts into auto-generated UIs, low-code apps, and DAG workflows.
 
-- **[ILLA Builder (`illacloud/illa-builder`)](https://github.com/illacloud/illa-builder)** [![GitHub stars](https://img.shields.io/github/stars/illacloud/illa-builder?style=social&color=white)](https://github.com/illacloud/illa-builder/stargazers)  
+- **[ILLA Builder (`illacloud/illa-builder`)](https://github.com/illacloud/illa-builder)** [![GitHub_Stars](https://img.shields.io/github/stars/illacloud/illa-builder?style=social&color=white)](https://github.com/illacloud/illa-builder/stargazers)  
   Apache-2.0 open-source low-code application builder delivering real-time collaborative editing, AI agent integration, and direct SQL/NoSQL/REST data connectors.
 
-- **[Frappe Framework (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+- **[Frappe Framework (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
   MIT-licensed full-stack Python and JavaScript metadata-driven low-code web framework powering ERPNext with visual DocType builders, Form/Print designers, RBAC, and REST APIs.
 
-- **[Plasmic (`plasmicapp/plasmic`)](https://github.com/plasmicapp/plasmic)** [![GitHub stars](https://img.shields.io/github/stars/plasmicapp/plasmic?style=social&color=white)](https://github.com/plasmicapp/plasmic/stargazers)  
+- **[Plasmic (`plasmicapp/plasmic`)](https://github.com/plasmicapp/plasmic)** [![GitHub_Stars](https://img.shields.io/github/stars/plasmicapp/plasmic?style=social&color=white)](https://github.com/plasmicapp/plasmic/stargazers)  
   Open-source visual builder and headless studio that integrates directly into React and Next.js codebases so developers and designers can co-build production applications.
 
-- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
+- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
   Open-source, self-hostable collaborative database and visual Application Builder enabling teams to build internal portals, public apps, and automated workflows.
 
-- **[Lowdefy (`lowdefy/lowdefy`)](https://github.com/lowdefy/lowdefy)** [![GitHub stars](https://img.shields.io/github/stars/lowdefy/lowdefy?style=social&color=white)](https://github.com/lowdefy/lowdefy/stargazers)  
+- **[Lowdefy (`lowdefy/lowdefy`)](https://github.com/lowdefy/lowdefy)** [![GitHub_Stars](https://img.shields.io/github/stars/lowdefy/lowdefy?style=social&color=white)](https://github.com/lowdefy/lowdefy/stargazers)  
   Apache-2.0 config-driven low-code framework turning declarative YAML/JSON definitions into full-stack web apps, admin panels, and approval workflows.
 
-- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
+- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub_Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   Apache-2.0 open-source Salesforce alternative providing a metadata-driven low-code platform, visual workflow automation, CRM, and enterprise messaging.
 
-- **[Saltcorn (`saltcorn/saltcorn`)](https://github.com/saltcorn/saltcorn)** [![GitHub stars](https://img.shields.io/github/stars/saltcorn/saltcorn?style=social&color=white)](https://github.com/saltcorn/saltcorn/stargazers)  
+- **[Saltcorn (`saltcorn/saltcorn`)](https://github.com/saltcorn/saltcorn)** [![GitHub_Stars](https://img.shields.io/github/stars/saltcorn/saltcorn?style=social&color=white)](https://github.com/saltcorn/saltcorn/stargazers)  
   MIT-licensed open-source no-code web application builder built on Node.js and PostgreSQL featuring visual table/view/page builders and an extensible plugin marketplace.
 
-- **[Joget DX (`jogetworkflow/jw-community`)](https://github.com/jogetworkflow/jw-community)** [![GitHub stars](https://img.shields.io/github/stars/jogetworkflow/jw-community?style=social&color=white)](https://github.com/jogetworkflow/jw-community/stargazers)  
+- **[Joget DX (`jogetworkflow/jw-community`)](https://github.com/jogetworkflow/jw-community)** [![GitHub_Stars](https://img.shields.io/github/stars/jogetworkflow/jw-community?style=social&color=white)](https://github.com/jogetworkflow/jw-community/stargazers)  
   Open-source Java-based enterprise low-code/no-code application platform combining visual form builders, list/UI builders, and BPM workflow automation.
 
-- **[Axelor Open Platform (`axelor/axelor-open-platform`)](https://github.com/axelor/axelor-open-platform)** [![GitHub stars](https://img.shields.io/github/stars/axelor/axelor-open-platform?style=social&color=white)](https://github.com/axelor/axelor-open-platform/stargazers)  
+- **[Axelor Open Platform (`axelor/axelor-open-platform`)](https://github.com/axelor/axelor-open-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/axelor/axelor-open-platform?style=social&color=white)](https://github.com/axelor/axelor-open-platform/stargazers)  
   AGPL-3.0 modular Java and React low-code business application framework featuring visual domain modeling, BPMN workflow orchestration, and dynamic view builders.
 
-- **[Convertigo (`convertigo/convertigo`)](https://github.com/convertigo/convertigo)** [![GitHub stars](https://img.shields.io/github/stars/convertigo/convertigo?style=social&color=white)](https://github.com/convertigo/convertigo/stargazers)  
+- **[Convertigo (`convertigo/convertigo`)](https://github.com/convertigo/convertigo)** [![GitHub_Stars](https://img.shields.io/github/stars/convertigo/convertigo?style=social&color=white)](https://github.com/convertigo/convertigo/stargazers)  
   AGPL-3.0 enterprise low-code/no-code mobile and web studio featuring visual sequence orchestration, offline data sync, and legacy/ERP connectors.
 
-- **[ComposeFlow (`ComposeFlow/ComposeFlow`)](https://github.com/ComposeFlow/ComposeFlow)** [![GitHub stars](https://img.shields.io/github/stars/ComposeFlow/ComposeFlow?style=social&color=white)](https://github.com/ComposeFlow/ComposeFlow/stargazers)  
+- **[ComposeFlow (`ComposeFlow/ComposeFlow`)](https://github.com/ComposeFlow/ComposeFlow)** [![GitHub_Stars](https://img.shields.io/github/stars/ComposeFlow/ComposeFlow?style=social&color=white)](https://github.com/ComposeFlow/ComposeFlow/stargazers)  
   Open-source AI-first visual drag-and-drop builder generating runnable Kotlin Compose Multiplatform mobile/desktop apps.
 
 **Frameworks for building custom systems**: Combine **Frappe Framework** or **NocoBase** (for metadata-driven data models & RBAC) with **Appsmith / ToolJet / Budibase** (for rapid visual frontends), **Windmill / n8n / Activepieces** (for backend workflows), and **Directus / Baserow** for a complete, zero-lock-in Low-Code Application Platform.
